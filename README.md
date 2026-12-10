@@ -7,7 +7,7 @@ Impulse keynote (12–15 min, virtual) for the GIZ TVET and Labour Market commun
 
 | Format | Link |
 | --- | --- |
-| **▶ Run the presentation directly** (interactive web) | **https://ovgu-vet-teched.github.io/GIZ_impulse_lecture/presentation.html** |
+| **▶ Run the presentation directly** (interactive web) | **https://ovgu-vet-teched.github.io/GIZ_impulse_lecture/presentation_to_be_V2.html** |
 | Overview page (all versions, LiaScript examples) | https://ovgu-vet-teched.github.io/GIZ_impulse_lecture/ |
 | Behind the scenes: one keynote built three ways | https://ovgu-vet-teched.github.io/GIZ_impulse_lecture/behind-the-scenes.html |
 | **LiaScript version** (V3 + interlude “A new way to talk to computers”) | **https://ovgu-vet-teched.github.io/GIZ_impulse_lecture/liascript.html** · [direct LiaScript link](https://liascript.github.io/course/?https://raw.githubusercontent.com/OVGU-VET-TechEd/GIZ_impulse_lecture/main/keynote.md) |
